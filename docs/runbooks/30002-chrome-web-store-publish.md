@@ -117,7 +117,7 @@ If any §3a item is unchecked, the agent fixes what it can (write missing releas
 ### 4a. Build (agent does this)
 
 ```bash
-cd /c/Users/mcwiz/Projects/Clio
+cd //wsl.localhost/Ubuntu/home/mcwiz/Projects/Clio
 python tools/build_release.py  # produces dist/clio-chrome-vX.Y.Z.zip
 ```
 
@@ -126,7 +126,7 @@ python tools/build_release.py  # produces dist/clio-chrome-vX.Y.Z.zip
 Fallback if `tools/build_release.py` is missing or broken:
 
 ```bash
-cd /c/Users/mcwiz/Projects/Clio
+cd //wsl.localhost/Ubuntu/home/mcwiz/Projects/Clio
 rm -f dist/clio-chrome-v*.zip  # clean stale artifacts manually
 cd extensions
 zip -r ../dist/clio-chrome-vX.Y.Z.zip . -x '.*' -x '*/.*' -x 'node_modules/*'
@@ -135,7 +135,7 @@ zip -r ../dist/clio-chrome-vX.Y.Z.zip . -x '.*' -x '*/.*' -x 'node_modules/*'
 ### 4b. Verify (agent does this)
 
 ```bash
-cd /c/Users/mcwiz/Projects/Clio
+cd //wsl.localhost/Ubuntu/home/mcwiz/Projects/Clio
 unzip -l dist/clio-chrome-vX.Y.Z.zip
 ```
 

@@ -19,8 +19,8 @@ decrypted PAT lives only in this process's heap; an agent that spawns the
 process is its parent and can read that heap, which dissolves the guarantee.
 An agent may write this script. It may not run it.
 
-    cd C:\\Users\\mcwiz\\Projects\\AssemblyZero
-    poetry run python C:\\Users\\mcwiz\\Projects\\Clio\\tools\\land_test_workflow.py --apply
+    cd \\\\wsl.localhost\\Ubuntu\\home\\mcwiz\\Projects\\AssemblyZero
+    poetry run python \\\\wsl.localhost\\Ubuntu\\home\\mcwiz\\Projects\\Clio\\tools\\land_test_workflow.py --apply
 
 Run from AssemblyZero so poetry supplies `requests` and `_pat_session`.
 Without `--apply` it prints what it would do and touches nothing.
@@ -45,7 +45,7 @@ from pathlib import Path
 import requests
 
 # _pat_session lives in AssemblyZero's tools/ alongside the ADR that defines it.
-AZ_TOOLS = Path(r"C:\Users\mcwiz\Projects\AssemblyZero\tools")
+AZ_TOOLS = Path(r"\\wsl.localhost\Ubuntu\home\mcwiz\Projects\AssemblyZero\tools")
 if str(AZ_TOOLS) not in sys.path:
     sys.path.insert(0, str(AZ_TOOLS))
 

@@ -5,8 +5,8 @@ You are a team member on the Clio project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/Clio`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\Clio`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/Clio`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\Clio`
+- **Project Root (Unix):** `/home/mcwiz/Projects/Clio`
 - **Worktree Pattern:** `Clio-{IssueID}` (e.g., `Clio-156`)
 
 ## Project-Specific Context

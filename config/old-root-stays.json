@@ -1,0 +1,10 @@
+{
+  "_about": "Lines the old-root rewrite must leave as written in this repository. Each entry names a file, the line's stripped text, and why it stays.",
+  "stays": [
+    {
+      "file": "docs/runbooks/30001-development-runbook.md",
+      "text": "python //wsl.localhost/Ubuntu/home/mcwiz/Projects/Clio/tools/generate_icons.py --transparent",
+      "why": "The fence is a Git Bash command (its first line uses a /c/Users path), so the reader is a Windows shell and the share spelling is the one it can open."
+    }
+  ]
+}

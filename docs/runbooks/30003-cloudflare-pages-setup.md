@@ -146,7 +146,7 @@ Visit `https://cliocast.com/privacy` in a browser. It should render the privacy 
 Now that `https://cliocast.com` resolves, set the GitHub repo's `homepage` field to it (plus description and topics) via the classic-PAT script:
 
 ```bash
-cd //wsl.localhost/Ubuntu/home/mcwiz/Projects/AssemblyZero
+cd /home/mcwiz/Projects/AssemblyZero
 poetry run python tools/update_clio_repo_metadata.py
 ```
 
@@ -180,7 +180,7 @@ Use this path only if you've decided against the GitHub integration. Each deploy
 ### One-time setup
 
 ```bash
-cd //wsl.localhost/Ubuntu/home/mcwiz/Projects/Clio
+cd /home/mcwiz/Projects/Clio
 wrangler whoami                                       # verify Cloudflare identity
 wrangler pages project create clio --production-branch=main   # creates the project
 python tools/build_site.py                            # build dist/site/ from docs/
@@ -198,7 +198,7 @@ Same as Path A Step 5 — through the dashboard. Wrangler doesn't (yet) have a s
 After merging a PR that touches `docs/index.html`, `docs/privacy.html`, or `docs/_redirects`:
 
 ```bash
-cd //wsl.localhost/Ubuntu/home/mcwiz/Projects/Clio
+cd /home/mcwiz/Projects/Clio
 git pull
 python tools/build_site.py
 wrangler pages deploy dist/site --project-name=clio

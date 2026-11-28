@@ -35,7 +35,7 @@ Usage: `/zugzwang [--help] [--tail N] [--clear]`
 4. Propagates logging to spawned agents
 
 **Log location:**
-`C:\Users\mcwiz\.claude\projects\C--Users-mcwiz-Projects-Clio\zugzwang.log`
+`/home/mcwiz/.claude/projects/-home-mcwiz-Projects-Clio/zugzwang.log`
 
 **Why "zugzwang"?**
 Chess term: a position where any move worsens your situation. Perfect metaphor for permission friction - you're stuck waiting for approval, unable to proceed.
@@ -54,7 +54,7 @@ Parse `$ARGUMENTS`:
 ### Step 2: Log File Path
 
 ```
-LOG_PATH = C:\Users\mcwiz\.claude\projects\C--Users-mcwiz-Projects-Clio\zugzwang.log
+LOG_PATH = /home/mcwiz/.claude/projects/-home-mcwiz-Projects-Clio/zugzwang.log
 ```
 
 ### Step 3: Execute Based on Mode
@@ -79,7 +79,7 @@ Output to user:
 **Zugzwang Active**
 
 From this point forward, I will log all permission-related events to:
-`C:\Users\mcwiz\.claude\projects\C--Users-mcwiz-Projects-Clio\zugzwang.log`
+`/home/mcwiz/.claude/projects/-home-mcwiz-Projects-Clio/zugzwang.log`
 
 Events logged:
 - PATTERN_RISKY: Commands with |, &&, ; before execution
@@ -154,7 +154,7 @@ TIMESTAMP | TOOL_DENIED | agent:opus | tool:unknown | context:"user indicated de
 **ZUGZWANG LOGGING ACTIVE:**
 
 You MUST log permission-related events to:
-C:\Users\mcwiz\.claude\projects\C--Users-mcwiz-Projects-Clio\zugzwang.log
+/home/mcwiz/.claude/projects/-home-mcwiz-Projects-Clio/zugzwang.log
 
 **Before ANY Bash command that:**
 - Contains | (pipe), && (chain), or ; (separator)
@@ -207,12 +207,12 @@ TIMESTAMP | EVENT_TYPE | agent:MODEL | tool:TOOL | context:"DESCRIPTION" | statu
 
 **Manual check anytime:**
 ```
-Read: C:\Users\mcwiz\.claude\projects\C--Users-mcwiz-Projects-Clio\zugzwang.log
+Read: /home/mcwiz/.claude/projects/-home-mcwiz-Projects-Clio/zugzwang.log
 ```
 
 **From Bash:**
 ```bash
-**Bash Check:** `cat /c/Users/mcwiz/.claude/projects/C--Users-mcwiz-Projects-Clio/zugzwang.log`
+**Bash Check:** `cat /home/mcwiz/.claude/projects/-home-mcwiz-Projects-Clio/zugzwang.log`
 **Scan:** No &&, |, ; → CLEAN
 **Action:** Execute
 ```

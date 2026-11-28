@@ -60,7 +60,7 @@ from pathlib import Path
 
 import requests
 
-AZ_TOOLS = Path(r"\\wsl.localhost\Ubuntu\home\mcwiz\Projects\AssemblyZero\tools")
+AZ_TOOLS = Path("/home/mcwiz/Projects/AssemblyZero/tools")
 if str(AZ_TOOLS) not in sys.path:
     sys.path.insert(0, str(AZ_TOOLS))
 

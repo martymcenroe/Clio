@@ -152,7 +152,7 @@ Clio/
 
 ```bash
 poetry run --directory /c/Users/mcwiz/Projects/AgentOS \
-  python /c/Users/mcwiz/Projects/Clio/tools/generate_icons.py --transparent
+  python //wsl.localhost/Ubuntu/home/mcwiz/Projects/Clio/tools/generate_icons.py --transparent
 ```
 
 Required sizes: 16px, 32px, 48px, 128px

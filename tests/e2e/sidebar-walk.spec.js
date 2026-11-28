@@ -16,7 +16,7 @@
  *      it happen; the console prints a play-by-play.
  *   4. Saves the raw sidebar DOM to data/sidebar-captures/ (gitignored).
  *
- * Run (from C:\Users\mcwiz\Projects\Clio, in PowerShell or bash):
+ * Run (from \\wsl.localhost\Ubuntu\home\mcwiz\Projects\Clio, in PowerShell or bash):
  *
  *     npx playwright test tests/e2e/sidebar-walk.spec.js --project=chromium
  *
